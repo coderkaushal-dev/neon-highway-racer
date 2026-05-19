@@ -1,0 +1,79 @@
+/* =========================================
+   PROJECT: Neon Highway Racer
+   AUTHOR: Coder Kaushal
+========================================= */
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+
+body {
+    background-color: #050505;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    color: #fff;
+    touch-action: none; /* Prevents swipe-to-refresh and zooming on mobile */
+}
+
+.game-container {
+    position: relative;
+    width: 350px;
+    height: 600px;
+    max-width: 100vw;
+    max-height: 100vh;
+    background: #111;
+    border: 3px solid #00d2ff;
+    box-shadow: 0 0 30px rgba(0, 210, 255, 0.3);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.ui-layer {
+    position: absolute;
+    width: 100%;
+    z-index: 10;
+    pointer-events: none;
+    text-align: center;
+    padding: 20px;
+}
+
+.score-board {
+    background: rgba(0, 0, 0, 0.7);
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 50px;
+    border: 1px solid #00d2ff;
+    font-weight: bold;
+    color: #00d2ff;
+    letter-spacing: 1px;
+}
+
+#start-msg {
+    margin-top: 250px;
+    font-size: 18px;
+    background: rgba(0,0,0,0.8);
+    padding: 10px;
+    border-radius: 5px;
+}
+
+canvas {
+    display: block;
+    background: #1a1a1a;
+    max-width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* UI Credit */
+.ui-credit-inside {
+    position: absolute;
+    bottom: 15px;
+    width: 100%;
+    text-align: center;
+    font-size: 11px;
+    z-index: 10;
+    background: rgba(0,0,0,0.5);
+    padding: 5px 0;
+}
+.ui-credit-inside a { color: #00d2ff; text-decoration: none; font-weight: bold; pointer-events: auto; }
